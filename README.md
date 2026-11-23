@@ -31,13 +31,14 @@ These products are a stronger representation of my engineering experience than p
 
 **Also delivered**
 
-- **Cerebra:** Multimodal document intelligence across PDFs, images, handwritten notes, audio, and video, with checkpointed LangGraph workflows and human review. [Product](https://cerebra.jambits.io/)
+- **Cerebra:** Multimodal document intelligence across PDFs, images, handwritten notes, audio, and video, with checkpointed LangGraph workflows and human review. [Product](https://jambits.io/cerebra/)
 - **Legal AI Agent MVP:** A scoped, deployed MVP for an Upwork client. I recommended validating the idea before committing to a larger build. The client left a 5-star review. [Client profile and feedback](https://www.upwork.com/freelancers/~01d356fcc8c8e07e51)
 
 ## Open-source engineering
 
 | Project | Why it exists | See it |
 | --- | --- | --- |
+| **Kancha PM** | A private AI-native project-management desk for coding agents. Connects Jira and GitHub work, tracks blockers and team handoffs, and turns delivery evidence into actionable next steps. | [Code + demo](https://github.com/maazbin/kancha-pm) |
 | **JobPilot** | Let an external coding agent operate logged-in browser workflows with MCP tools, persistent application history, and failure evidence. No embedded LLM. | [Code](https://github.com/maazbin/jobpilot) · [Demo](https://github.com/maazbin/jobpilot/blob/main/docs/demo.gif) |
 | **devcontract** | Give coding agents deterministic repository understanding and evidence from Git history. | [Code](https://github.com/maazbin/devcontract) |
 | **Leadline** | Organize local business outreach across browser workflows, records, and action controls. | [Code](https://github.com/maazbin/leadline) |
