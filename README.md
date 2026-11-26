@@ -1,53 +1,50 @@
 # Maaz Bin Mustaqeem
 
-**Software engineer building AI products, backend systems, and the architecture that makes them reliable.**
+### I build AI systems that do the work, not just generate answers.
 
-I take on engineering problems from the first design decision through implementation and deployment. My work spans Python/FastAPI, agent infrastructure, RAG, evaluation, AWS, and multi-tenant SaaS, often with international teams.
+Software engineer, AI systems builder, and co-founder at [Jambits](https://jambits.io/). I build production Python backends and agentic workflows, then make the tools, memory, failure recovery, and human controls that let those systems operate outside a demo.
 
-**[Portfolio](https://maazbin.github.io/portfolio/)** · **[Work with me](mailto:maaz.mstqm@gmail.com?subject=Engineering%20project)** · [Upwork](https://www.upwork.com/freelancers/~01d356fcc8c8e07e51) · [LinkedIn](https://www.linkedin.com/in/maaz-bin-mustaqeem-34990b194/) · [Video introduction](https://youtu.be/WBjUWPSJlfQ)
+Lately I've been building **tools for the people building with AI**: a coding-agent project manager, a job automation system that learns from failed workflows, and model-independent filmmaking skills with real rendering paths.
 
-## Production work
+[Portfolio](https://maazbin.github.io/portfolio/) · [Watch my introduction](https://youtu.be/WBjUWPSJlfQ) · [LinkedIn](https://www.linkedin.com/in/maaz-bin-mustaqeem-34990b194/) · [Upwork](https://www.upwork.com/freelancers/~01d356fcc8c8e07e51) · [Let's work together](mailto:maaz.mstqm@gmail.com?subject=Engineering%20project)
 
-These products are a stronger representation of my engineering experience than public repositories alone. They were developed with teams; the source code for commercial systems is not public.
+## What I've been building lately
+
+| Project | The problem it tackles | Explore |
+| --- | --- | --- |
+| [**Kancha PM**](https://github.com/maazbin/kancha-pm) | Coding agents lose the thread between tickets, reviews, blockers, and handoffs. Kancha gives them a private desk connected to Jira and GitHub, backed by evidence and delivery analytics. | [Code and screenshots](https://github.com/maazbin/kancha-pm) |
+| [**JobPilot**](https://github.com/maazbin/jobpilot) | Browser-based applications break as sites change. An external coding agent drives MCP tools, retains application history, captures failures, and can contribute fixes as code. | [Source](https://github.com/maazbin/jobpilot) · [Execution demo](https://github.com/maazbin/jobpilot/blob/main/docs/demo.gif) |
+| [**Creator Runbook**](https://github.com/maazbin/creator-runbook) | Go from a film brief and available footage to platform-specific masters without manually working through an editor. The skill defines the craft, rendering, consistency, and delivery workflow. | [Skill and example](https://github.com/maazbin/creator-runbook) |
+| [**Filmcraft**](https://github.com/maazbin/filmcraft-skill) | Turn research and a creative brief into usable scripts, shot plans, continuity records, and a Python/FFmpeg production path. | [Source](https://github.com/maazbin/filmcraft-skill) · [Animated example](https://github.com/maazbin/filmcraft-skill/blob/main/media/booklet-study.mp4) |
+| [**devcontract**](https://github.com/maazbin/devcontract) | Give coding agents cited repository history and deterministic engineering context instead of invented explanations. | [MCP tooling](https://github.com/maazbin/devcontract) |
+
+These projects have different maturity levels. The repositories document their supported features, demos, and known limits.
+
+## Production systems I've helped build
 
 <table>
 <tr>
-<td width="43%" valign="top"><a href="https://xyova.com/"><img src="https://raw.githubusercontent.com/maazbin/portfolio/main/images/xyova-preview.png" alt="Actual screenshot of the Xyova website" width="520"></a></td>
-<td valign="top"><h3><a href="https://xyova.com/">Xyova</a> | AI lesson evaluation</h3>
-<strong>The challenge:</strong> A lesson score means little if its reasoning cannot be checked.<br><br>
-<strong>My work:</strong> AI evaluation and backend architecture, recorded-lesson processing, multilingual workflows, and findings tied to quoted, timestamped evidence with statistical review.<br><br>
-<a href="https://xyova.com/">Live product</a> · <a href="https://maazbin.github.io/portfolio/#work">Engineering case study</a>
+<td width="42%" valign="top"><a href="https://xyova.com/"><img src="https://raw.githubusercontent.com/maazbin/portfolio/main/images/xyova-preview.png" alt="Xyova product website" width="500"></a></td>
+<td valign="top"><h3><a href="https://xyova.com/">Xyova</a> · Evidence-backed AI evaluation</h3>
+Recorded classroom lessons are evaluated against teaching criteria, with quoted and timestamped evidence and statistical review. My work spans evaluation architecture, Python/FastAPI services, pipeline design, and technical delivery.
 </td>
 </tr>
 <tr>
-<td width="43%" valign="top"><a href="https://mishkatvle.com/"><img src="https://raw.githubusercontent.com/maazbin/portfolio/main/images/mishkat-vle-preview.png" alt="Actual screenshot of the Mishkat VLE website" width="520"></a></td>
-<td valign="top"><h3><a href="https://mishkatvle.com/">Mishkat VLE</a> | Multi-tenant education platform</h3>
-<strong>The challenge:</strong> Students, teachers, parents, and administrators need distinct workflows on a shared system.<br><br>
-<strong>My work:</strong> FastAPI/PostgreSQL architecture, AWS services, role-aware backend design, asynchronous workflows, and infrastructure supporting live classes and AI-powered learning.<br><br>
-<a href="https://mishkatvle.com/">Live product</a> · <a href="https://maazbin.github.io/portfolio/#work">Engineering case study</a>
+<td width="42%" valign="top"><a href="https://mishkatvle.com/"><img src="https://raw.githubusercontent.com/maazbin/portfolio/main/images/mishkat-vle-preview.png" alt="Mishkat VLE product website" width="500"></a></td>
+<td valign="top"><h3><a href="https://mishkatvle.com/">Mishkat VLE</a> · Multi-tenant education SaaS</h3>
+Different portals for students, teachers, parents, and admins on a shared data model. I work on backend architecture, integrations, AWS infrastructure, and AI-powered learning workflows.
 </td>
 </tr>
 </table>
 
-**Also delivered**
+**Other work:** [Cerebra](https://jambits.io/cerebra/) was a multimodal document intelligence project with LangGraph checkpoints and human review. Its original app is retired; the linked page is an archived demo. I also delivered a legal AI MVP for an Upwork client who left [a five-star review](https://www.upwork.com/freelancers/~01d356fcc8c8e07e51).
 
-- **Cerebra:** Multimodal document intelligence across PDFs, images, handwritten notes, audio, and video, with checkpointed LangGraph workflows and human review. [Product](https://jambits.io/cerebra/)
-- **Legal AI Agent MVP:** A scoped, deployed MVP for an Upwork client. I recommended validating the idea before committing to a larger build. The client left a 5-star review. [Client profile and feedback](https://www.upwork.com/freelancers/~01d356fcc8c8e07e51)
+## The engineering behind it
 
-## Open-source engineering
+Python · FastAPI · PostgreSQL · AWS · Celery · Redis · RAG · LangGraph · MCP · JavaScript/TypeScript · Agent tools · CI/CD · Evaluation · Browser automation · FFmpeg
 
-| Project | Why it exists | See it |
-| --- | --- | --- |
-| **Kancha PM** | A private AI-native project-management desk for coding agents. Connects Jira and GitHub work, tracks blockers and team handoffs, and turns delivery evidence into actionable next steps. | [Code + demo](https://github.com/maazbin/kancha-pm) |
-| **JobPilot** | Let an external coding agent operate logged-in browser workflows with MCP tools, persistent application history, and failure evidence. No embedded LLM. | [Code](https://github.com/maazbin/jobpilot) · [Demo](https://github.com/maazbin/jobpilot/blob/main/docs/demo.gif) |
-| **devcontract** | Give coding agents deterministic repository understanding and evidence from Git history. | [Code](https://github.com/maazbin/devcontract) |
-| **Leadline** | Organize local business outreach across browser workflows, records, and action controls. | [Code](https://github.com/maazbin/leadline) |
-| **FastAPI Boilerplate** | A reusable base for authenticated Python APIs, sessions, validation, and organized backend modules. | [Code](https://github.com/maazbin/fastapi-boilerplate) |
+I care about the parts of AI products that become difficult after the first demo: **state, permissions, observability, retries, evidence, and when to put a human back in control**. I use coding agents heavily, but own the architecture, security boundaries, reviews, and delivery decisions.
 
-## How I approach engineering
+Working remotely with teams globally. If you have a difficult backend, AI product, or agentic workflow to build or repair, [send me the messy version](mailto:maaz.mstqm@gmail.com?subject=Engineering%20challenge).
 
-I start with the business constraint, not the framework. I try to remove unnecessary complexity, make tradeoffs visible, and leave behind systems that can be maintained.
-
-A practical example: for a recording workflow, S3 multipart uploads and crash recovery were a better fit than building an unnecessary real-time streaming pipeline.
-
-**Have a difficult problem or a product to build?** [Send me the context](mailto:maaz.mstqm@gmail.com?subject=Engineering%20challenge). Projects, technical consulting, and engineering partnerships are welcome.
+[Engineering portfolio →](https://maazbin.github.io/portfolio/)
