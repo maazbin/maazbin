@@ -1,24 +1,20 @@
+[![Maaz Bin Mustaqeem · Engineering for AI agents](images/agent-systems.png)](https://maazbin.github.io/portfolio/)
+
 # Maaz Bin Mustaqeem
 
-Software engineer and co-founder at [Jambits](https://jambits.io/). I build Python backends and AI systems for product teams. At Xyova, that means tracing a lesson evaluation back to the teacher’s words. In my open-source work, it means giving coding agents a record of the work they can resume and people can review.
+I build the interfaces between coding agents and the work people give them. At [Jambits](https://jambits.io/) I’m a co-founder. At Mishkat Quantum Labs I work on backend architecture and AI evaluation.
 
-[Engineering portfolio](https://maazbin.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/maaz-bin-mustaqeem-34990b194/) · [Upwork](https://www.upwork.com/freelancers/~01d356fcc8c8e07e51) · [Video introduction](https://youtu.be/WBjUWPSJlfQ)
+[Explore the interactive portfolio](https://maazbin.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/maaz-bin-mustaqeem-34990b194/) · [Video introduction](https://youtu.be/WBjUWPSJlfQ)
 
-## Featured project · Creator Runbook
+## Three workflows you can follow
 
-I built Creator Runbook to take a coding agent from a brief to a finished film. Its local studio keeps the evidence, edit, captions and review notes with the project. For *Making Yarmuk*, one project holds a YouTube short, an Instagram carousel and a LinkedIn text post.
+| Project | Input → handoff → result | Explore |
+| --- | --- | --- |
+| Creator Runbook | A brief and source footage → reviewed cut → video, carousel or written release | [Studio and skill](https://github.com/maazbin/creator-runbook) · [Finished animation](https://github.com/maazbin/creator-runbook/blob/main/examples/last-train/film.mp4) |
+| Kancha PM | A ticket and pull request → a history of decisions → the developer’s next action | [Project desk](https://github.com/maazbin/kancha-pm) |
+| JobPilot | An application task → browser tools and persistent history → a result or a recorded failure | [Execution demo](https://github.com/maazbin/jobpilot/blob/main/docs/demo.gif) · [Source](https://github.com/maazbin/jobpilot) |
 
-[![Creator Runbook’s content library, showing release formats and review status across six platforms](https://raw.githubusercontent.com/maazbin/creator-runbook/main/docs/images/content-library.png)](https://github.com/maazbin/creator-runbook#browse-the-content-library)
-
-[Explore the skill and studio](https://github.com/maazbin/creator-runbook) · [Watch the Last Train animation](https://github.com/maazbin/creator-runbook/blob/main/examples/last-train/film.mp4)
-
-## Developer tools
-
-| Project | What it helps a developer do |
-| --- | --- |
-| [Kancha PM](https://github.com/maazbin/kancha-pm) | Find the Jira ticket, pull request or teammate a piece of work is waiting on, with a timeline of the handoff. |
-| [JobPilot](https://github.com/maazbin/jobpilot) | Run application workflows through MCP, keep their history and inspect the step that failed. [Watch the demo](https://github.com/maazbin/jobpilot/blob/main/docs/demo.gif). |
-| [devcontract](https://github.com/maazbin/devcontract) | Give a coding agent repository context it can cite back to Git history. |
+For the Git history behind an engineering decision, I also maintain [devcontract](https://github.com/maazbin/devcontract).
 
 ## Production systems I've helped build
 
