@@ -1,24 +1,24 @@
 # Maaz Bin Mustaqeem
 
-### I build AI systems that do the work, not just generate answers.
+Software engineer and co-founder at [Jambits](https://jambits.io/). I build Python backends and AI systems for product teams. At Xyova, that means tracing a lesson evaluation back to the teacher’s words. In my open-source work, it means giving coding agents a record of the work they can resume and people can review.
 
-Software engineer, AI systems builder, and co-founder at [Jambits](https://jambits.io/). I build production Python backends and agentic workflows, then make the tools, memory, failure recovery, and human controls that let those systems operate outside a demo.
+[Engineering portfolio](https://maazbin.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/maaz-bin-mustaqeem-34990b194/) · [Upwork](https://www.upwork.com/freelancers/~01d356fcc8c8e07e51) · [Video introduction](https://youtu.be/WBjUWPSJlfQ)
 
-Lately I've been building **tools for the people building with AI**: a coding-agent project manager, a job automation system that learns from failed workflows, and model-independent filmmaking skills with real rendering paths.
+## Featured project · Creator Runbook
 
-[Portfolio](https://maazbin.github.io/portfolio/) · [Watch my introduction](https://youtu.be/WBjUWPSJlfQ) · [LinkedIn](https://www.linkedin.com/in/maaz-bin-mustaqeem-34990b194/) · [Upwork](https://www.upwork.com/freelancers/~01d356fcc8c8e07e51) · [Let's work together](mailto:maaz.mstqm@gmail.com?subject=Engineering%20project)
+I built Creator Runbook to take a coding agent from a brief to a finished film. Its local studio keeps the evidence, edit, captions and review notes with the project. For *Making Yarmuk*, one project holds a YouTube short, an Instagram carousel and a LinkedIn text post.
 
-## What I've been building lately
+[![Creator Runbook’s content library, showing release formats and review status across six platforms](https://raw.githubusercontent.com/maazbin/creator-runbook/main/docs/images/content-library.png)](https://github.com/maazbin/creator-runbook#browse-the-content-library)
 
-| Project | The problem it tackles | Explore |
-| --- | --- | --- |
-| [**Kancha PM**](https://github.com/maazbin/kancha-pm) | Coding agents lose the thread between tickets, reviews, blockers, and handoffs. Kancha gives them a private desk connected to Jira and GitHub, backed by evidence and delivery analytics. | [Code and screenshots](https://github.com/maazbin/kancha-pm) |
-| [**JobPilot**](https://github.com/maazbin/jobpilot) | Browser-based applications break as sites change. An external coding agent drives MCP tools, retains application history, captures failures, and can contribute fixes as code. | [Source](https://github.com/maazbin/jobpilot) · [Execution demo](https://github.com/maazbin/jobpilot/blob/main/docs/demo.gif) |
-| [**Creator Runbook**](https://github.com/maazbin/creator-runbook) | Go from a film brief and available footage to platform-specific masters without manually working through an editor. The skill defines the craft, rendering, consistency, and delivery workflow. | [Skill and example](https://github.com/maazbin/creator-runbook) |
-| [**Filmcraft**](https://github.com/maazbin/filmcraft-skill) | Turn research and a creative brief into usable scripts, shot plans, continuity records, and a Python/FFmpeg production path. | [Source](https://github.com/maazbin/filmcraft-skill) · [Animated example](https://github.com/maazbin/filmcraft-skill/blob/main/media/booklet-study.mp4) |
-| [**devcontract**](https://github.com/maazbin/devcontract) | Give coding agents cited repository history and deterministic engineering context instead of invented explanations. | [MCP tooling](https://github.com/maazbin/devcontract) |
+[Explore the skill and studio](https://github.com/maazbin/creator-runbook) · [Watch the Last Train animation](https://github.com/maazbin/creator-runbook/blob/main/examples/last-train/film.mp4)
 
-These projects have different maturity levels. The repositories document their supported features, demos, and known limits.
+## Developer tools
+
+| Project | What it helps a developer do |
+| --- | --- |
+| [Kancha PM](https://github.com/maazbin/kancha-pm) | Find the Jira ticket, pull request or teammate a piece of work is waiting on, with a timeline of the handoff. |
+| [JobPilot](https://github.com/maazbin/jobpilot) | Run application workflows through MCP, keep their history and inspect the step that failed. [Watch the demo](https://github.com/maazbin/jobpilot/blob/main/docs/demo.gif). |
+| [devcontract](https://github.com/maazbin/devcontract) | Give a coding agent repository context it can cite back to Git history. |
 
 ## Production systems I've helped build
 
@@ -37,14 +37,10 @@ Different portals for students, teachers, parents, and admins on a shared data m
 </tr>
 </table>
 
-**Other work:** [Cerebra](https://jambits.io/cerebra/) was a multimodal document intelligence project with LangGraph checkpoints and human review. Its original app is retired; the linked page is an archived demo. I also delivered a legal AI MVP for an Upwork client who left [a five-star review](https://www.upwork.com/freelancers/~01d356fcc8c8e07e51).
+**Cerebra** processed PDFs, handwritten notes, audio and video through checkpointed LangGraph workflows with human review. [Archived demo](https://jambits.io/cerebra/)
 
-## The engineering behind it
+**Legal AI Agent MVP** was a scoped client engagement delivered through Upwork. [Client feedback](https://www.upwork.com/freelancers/~01d356fcc8c8e07e51)
 
-Python · FastAPI · PostgreSQL · AWS · Celery · Redis · RAG · LangGraph · MCP · JavaScript/TypeScript · Agent tools · CI/CD · Evaluation · Browser automation · FFmpeg
+## Working together
 
-I care about the parts of AI products that become difficult after the first demo: **state, permissions, observability, retries, evidence, and when to put a human back in control**. I use coding agents heavily, but own the architecture, security boundaries, reviews, and delivery decisions.
-
-Working remotely with teams globally. If you have a difficult backend, AI product, or agentic workflow to build or repair, [send me the messy version](mailto:maaz.mstqm@gmail.com?subject=Engineering%20challenge).
-
-[Engineering portfolio →](https://maazbin.github.io/portfolio/)
+I work remotely from Karachi on Python/FastAPI services, PostgreSQL, AWS, AI evaluation and agent integrations. I also mentor developers. If you have a system to build or a workflow that keeps failing, [tell me where it gets stuck](mailto:maaz.mstqm@gmail.com?subject=Engineering%20project).
