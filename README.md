@@ -1,10 +1,12 @@
-[![Maaz Bin Mustaqeem · Engineering for AI agents](images/agent-systems.png)](https://maazbin.github.io/portfolio/)
+[![Watch Maaz Bin Mustaqeem’s video introduction on YouTube](https://raw.githubusercontent.com/maazbin/portfolio/main/images/maaz-youtube-intro.jpg)](https://youtu.be/WBjUWPSJlfQ?si=4XhIz2t3j-ybBHuP)
+
+[▶ Watch my introduction on YouTube](https://youtu.be/WBjUWPSJlfQ?si=4XhIz2t3j-ybBHuP)
 
 # Maaz Bin Mustaqeem
 
 I build the interfaces between coding agents and the work people give them. At [Jambits](https://jambits.io/) I’m a co-founder. At Mishkat Quantum Labs I work on backend architecture and AI evaluation.
 
-[Explore the interactive portfolio](https://maazbin.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/maaz-bin-mustaqeem-34990b194/) · [Video introduction](https://youtu.be/WBjUWPSJlfQ)
+[Explore the interactive portfolio](https://maazbin.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/maaz-bin-mustaqeem-34990b194/)
 
 ## Three workflows you can follow
 
