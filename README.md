@@ -42,3 +42,7 @@ Different portals for students, teachers, parents, and admins on a shared data m
 ## Working together
 
 I work remotely from Karachi on Python/FastAPI services, PostgreSQL, AWS, AI evaluation and agent integrations. I also mentor developers. If you have a system to build or a workflow that keeps failing, [tell me where it gets stuck](mailto:maaz.mstqm@gmail.com?subject=Engineering%20project).
+
+## Find me online
+
+[X](https://x.com/eyeofmaaz) · [LinkedIn](https://www.linkedin.com/in/maaz-bin-mustaqeem-34990b194/) · [YouTube](https://www.youtube.com/@maazbinmustaqeem) · [GitHub](https://github.com/maazbin/) · [Instagram](https://www.instagram.com/binmustaqeem/) · [Jambits](https://jambits.io/)
